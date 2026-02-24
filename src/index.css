@@ -1,0 +1,53 @@
+:root {
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.dashboard {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 350px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+.value {
+  font-size: 22px;
+  margin: 10px 0;
+}
+
+.status {
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.normal {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.high {
+  background-color: #f8d7da;
+  color: #721c24;
+}
